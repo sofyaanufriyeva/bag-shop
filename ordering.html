@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Оформление заказ</title>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__wrapper">
+                <a href="#" class="header__logo-link">LOOMICA BOUTIQUE</a>
+                <div class="header__inner">
+                    <nav class="header__nav">
+                        <ul class="header__nav-list">
+                            <li class="header__nav-item">
+                                <a href="#" class="header__nav-link">Каталог</a>
+                            </li>
+                            <li class="header__nav-item">
+                                <a href="#" class="header__nav-link">О мастерской</a>
+                            </li>
+                            <li class="header__nav-item">
+                                <a href="#" class="header__nav-link">Как заказать</a>
+                            </li>
+                        </ul>
+                    </nav>
+                    <button class="header__basket-btn">Корзина</button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="order">
+            <div class="container">
+                <div class="order__wrapper">
+                    <form class="order__form" action="#" method="POST">
+                        <h1 class="order__title">Оформление заказа</h1>
+                        <div class="order__input-wwrapper">
+                            <label class="order__input-label" for="name">Имя</label>
+                            <input class="order__input-field" id="name" type="text">
+                        </div>
+                        <div class="order__input-wwrapper">
+                            <label class="order__input-label" for="phone">Телефон или Telegram</label>
+                            <input class="order__input-field" id="phone" type="text">
+                        </div>
+                        <div class="order__input-wrapper">
+                            <label class="order__input-label" for="delivery-method">Способ получения</label>
+                            <select id="delivery-method" name="delivery_method" required>
+                                <option value="courier" selected>Курьером по городу</option>
+                                <option value="pickup">Самовывоз</option>
+                                <option value="kazpost">Казпочта</option>
+                                <option value="cdek">СДЭК / Транспортная компания</option>
+                            </select>
+                        </div>
+                        <div class="order__input-wwrapper">
+                            <label class="order__input-label" for="address">Адрес</label>
+                            <input class="order__input-field" id="address" type="text">
+                        </div>
+                        <div class="order__input-wwrapper">
+                            <label class="order__input-label" for="comment">Комментарий к заказу</label>
+                            <textarea class="order__input-field" name="comment" id="comment"></textarea>
+                        </div>
+                        <button class="order__order-btn">Отправить заказ</button>
+                    </form>
+                    <div class="order__info-wrapper">
+                        <span class="order__heading">Ваш заказ</span>
+                        <div class="order__product-info">
+                            <img class="order__product-image" src="./images/new-beaded-bag-1.jpg" alt="Сумка Aperol оранжевого цвета, плетенная из бусин" height="72" width="72">
+                            <div class="order__product-inner">
+                                <span class="order__product-name">Сумка "Aperol"</span>
+                                <span class="order__product-price">29 990 тг.</span>
+                                <div class="order__product-count-wrapper">
+                                    <div class="order__product-count-inner">
+                                        <button class="order__product-count-btn" type="button">-</button>
+                                        <span class="order__product-count">1</span>
+                                        <button class="order__product-count-btn" type="button">+</button>
+                                    </div>
+                                    <button class="order__product-delete" type="button">Удалить</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="order__product-info">
+                            <img class="order__product-image" src="./images/new-knitted-bag.jpg" alt="Сумка Forest светло-коричневого цвета, вязаная крючком" height="72" width="72">
+                            <div class="order__product-inner">
+                                <span class="order__product-name">Сумка "Forest"</span>
+                                <span class="order__product-price">18 990 тг.</span>
+                                <div class="order__product-count-wrapper">
+                                    <div class="order__product-count-inner">
+                                        <button class="order__product-count-btn" type="button">-</button>
+                                        <span class="order__product-count">1</span>
+                                        <button class="order__product-count-btn" type="button">+</button>
+                                    </div>
+                                    <button class="order__product-delete" type="button">Удалить</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="order__total-wrapper">
+                            <span class="order__total">Итого</span>
+                            <span class="order__total-price">48 980 тг.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__wrapper">
+                <a href="#" class="header__logo-link">LOOMICA BOUTIQUE</a>
+                <div class="footer__socials">
+                    <ul class="footer__socials-list">
+                        <li class="footer__socials-item">
+                            <a href="#" class="footer__socials-link" aria-label="Телеграм">
+                                <svg width="20" height="20" aria-hidden="true">
+                                    <use xlink:href="./icons/telegram.svg#telegram-icon"></use>
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="footer__socials-item">
+                            <a href="#" class="footer__socials-link" aria-label="Инстаграм">
+                                <svg width="20" height="20" aria-hidden="true">
+                                    <use xlink:href="./icons/instagram.svg#instagram-icon"></use>
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="footer__socials-item">
+                            <a href="#" class="footer__socials-link" aria-label="Почта">
+                                <svg width="20" height="20" aria-hidden="true">
+                                    <use xlink:href="./icons/mail.svg#mail-icon"></use>
+                                </svg>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <aside class="basket">
+        <div class="basket__wrapper">
+            <div class="basket__info-wrapper">
+                <span class="basket__title">Корзина</span>
+                <div class="basket__product-info">
+                    <img class="basket__product-image" src="./images/new-beaded-bag-1.jpg" alt="Сумка Aperol оранжевого цвета, плетенная из бусин" height="72" width="72">
+                    <div class="basket__product-inner">
+                        <span class="basket__product-name">Сумка "Aperol"</span>
+                        <span class="basket__product-price">29 990 тг.</span>
+                        <div class="basket__product-count-wrapper">
+                            <div class="basket__product-count-inner">
+                                <button class="basket__product-count-btn" type="button">-</button>
+                                <span class="basket__product-count">1</span>
+                                <button class="basket__product-count-btn" type="button">+</button>
+                            </div>
+                            <button class="basket__product-delete" type="button">Удалить</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="basket__product-info">
+                    <img class="basket__product-image" src="./images/new-knitted-bag.jpg" alt="Сумка Forest светло-коричневого цвета, вязаная крючком" height="72" width="72">
+                    <div class="basket__product-inner">
+                        <span class="basket__product-name">Сумка "Forest"</span>
+                        <span class="basket__product-price">18 990 тг.</span>
+                        <div class="basket__product-count-wrapper">
+                            <div class="basket__product-count-inner">
+                                <button class="basket__product-count-btn" type="button">-</button>
+                                <span class="basket__product-count">1</span>
+                                <button class="basket__product-count-btn" type="button">+</button>
+                            </div>
+                            <button class="basket__product-delete" type="button">Удалить</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="basket__links-wrapper">
+                <div class="basket__total-wrapper">
+                    <span class="basket__total">Итого</span>
+                    <span class="basket__total-price">48 980 тг.</span>
+                </div>
+                <a class="basket__order" href="#ordering.html">Оформить заказ</a>
+                <button class="basket__continue-btn" type="button">Продолжить покупки</button>
+            </div>
+        </div>
+    </aside>
+</body>
+</html>

@@ -25,7 +25,7 @@
                             </li>
                         </ul>
                     </nav>
-                    <button class="header__basket-btn">Корзина</button>
+                    <button class="header__basket-btn" type="button">Корзина</button>
                 </div>
             </div>
         </div>
@@ -103,7 +103,7 @@
     <footer class="footer">
         <div class="container">
             <div class="footer__wrapper">
-                <a href="#" class="header__logo-link">LOOMICA BOUTIQUE</a>
+                <a href="#" class="footer__logo-link">LOOMICA BOUTIQUE</a>
                 <div class="footer__socials">
                     <ul class="footer__socials-list">
                         <li class="footer__socials-item">
@@ -132,7 +132,7 @@
             </div>
         </div>
     </footer>
-    <aside class="basket">
+    <dialog class="basket">
         <button class="basket__close-btn" aria-label="Закрыть корзину">
             <svg class="basket__close-icon" width="20" height="20" aria-hidden="true">
                 <use xlink:href="./icons/close.svg#close-icon"></use>
@@ -140,7 +140,7 @@
         </button>
         <div class="basket__wrapper">
             <div class="basket__info-wrapper">
-                <span class="basket__title">Корзина</span>
+                <h2 class="basket__title">Корзина</h2>
                 <div class="basket__product-info">
                     <img class="basket__product-image" src="./images/new-beaded-bag-1.jpg" alt="Сумка Aperol оранжевого цвета, плетенная из бусин" height="72" width="72">
                     <div class="basket__product-inner">
@@ -148,11 +148,11 @@
                         <span class="basket__product-price">29 990 тг.</span>
                         <div class="basket__product-count-wrapper">
                             <div class="basket__product-count-inner">
-                                <button class="basket__product-count-btn" type="button">-</button>
+                                <button class="basket__product-count-btn" type="button" aria-label="Уменьшить количество">-</button>
                                 <span class="basket__product-count">1</span>
-                                <button class="basket__product-count-btn" type="button">+</button>
+                                <button class="basket__product-count-btn" type="button" aria-label="Увеличить количество">+</button>
                             </div>
-                            <button class="basket__product-delete" type="button">Удалить</button>
+                            <button class="basket__product-delete" type="button" aria-label="Удалить товар из корзины">Удалить</button>
                         </div>
                     </div>
                 </div>
@@ -163,11 +163,11 @@
                         <span class="basket__product-price">18 990 тг.</span>
                         <div class="basket__product-count-wrapper">
                             <div class="basket__product-count-inner">
-                                <button class="basket__product-count-btn" type="button">-</button>
+                                <button class="basket__product-count-btn" type="button" aria-label="Уменьшить количество">-</button>
                                 <span class="basket__product-count">1</span>
-                                <button class="basket__product-count-btn" type="button">+</button>
+                                <button class="basket__product-count-btn" type="button" aria-label="Увеличить количество">+</button>
                             </div>
-                            <button class="basket__product-delete" type="button">Удалить</button>
+                            <button class="basket__product-delete" type="button" aria-label="Удалить товар из корзины">Удалить</button>
                         </div>
                     </div>
                 </div>
@@ -177,10 +177,10 @@
                     <span class="basket__total">Итого</span>
                     <span class="basket__total-price">48 980 тг.</span>
                 </div>
-                <a class="basket__order" href="#ordering.html">Оформить заказ</a>
+                <a class="basket__order" href="ordering.html">Оформить заказ</a>
                 <button class="basket__continue-btn" type="button">Продолжить покупки</button>
             </div>
         </div>
-    </aside>
+    </dialog>
 </body>
 </html>

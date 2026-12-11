@@ -37,29 +37,38 @@
                         <h1 class="order__title">Оформление заказа</h1>
                         <div class="order__input-wrapper">
                             <label class="order__input-label" for="name">Имя</label>
-                            <input class="order__input-field" id="name" type="text">
+                            <input class="order__input-field" id="name" type="text" name="name" minlength="2" maxlength="50" autocomplete="name" required>
                         </div>
                         <div class="order__input-wrapper">
-                            <label class="order__input-label" for="phone">Телефон или Telegram</label>
-                            <input class="order__input-field" id="phone" type="text">
+                            <label class="order__input-label" for="phone">Телефон</label>
+                            <input class="order__input-field" id="phone" type="tel" name="phone" autocomplete="tel" pattern="[0-9+() -]{10,18}" title="От 10 до 18 символов: цифры, плюс, скобки, пробел или дефис" required>
                         </div>
                         <div class="order__input-wrapper">
-                            <label class="order__input-label" for="delivery-method">Способ получения</label>
+                            <label class="order__input-label" for="email">Email почта</label>
+                            <input class="order__input-field" id="email" type="email" name="email" autocomplete="email">
+                        </div>
+                        <fieldset class="order__input-wrapper">
+                            <legend for="delivery-method" class="order__input-label">Способ получения</legend>
                             <select id="delivery-method" name="delivery_method" required>
                                 <option value="courier" selected>Курьером по городу</option>
                                 <option value="pickup">Самовывоз</option>
                                 <option value="kazpost">Казпочта</option>
                                 <option value="cdek">СДЭК / Транспортная компания</option>
                             </select>
-                        </div>
+                        </fieldset>
                         <div class="order__input-wrapper">
                             <label class="order__input-label" for="address">Адрес</label>
-                            <input class="order__input-field" id="address" type="text">
+                            <input class="order__input-field" id="address" type="text" name="address" autocomplete="street-address">
+                        </div>
+                        <div class="order__input-wrapper">
+                            <label class="order__input-label" for="count">Количество сумок</label>
+                            <input class="order__input-field" id="count" type="number" min="1" max="5" name="count" required>
                         </div>
                         <div class="order__input-wrapper">
                             <label class="order__input-label" for="comment">Комментарий к заказу</label>
-                            <textarea class="order__input-field" name="comment" id="comment"></textarea>
+                            <textarea class="order__input-field" name="comment" id="comment" maxlength="300"></textarea>
                         </div>
+                        <label><input type="checkbox" name="agreement" required>Согласна на обработку данных</label>
                         <button class="order__order-btn">Отправить заказ</button>
                     </form>
                     <div class="order__info-wrapper">

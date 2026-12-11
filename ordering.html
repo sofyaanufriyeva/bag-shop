@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Оформление заказ</title>
+    <title>Оформление заказа</title>
 </head>
 <body>
     <header class="header">
@@ -33,7 +33,7 @@
         <section class="order">
             <div class="container">
                 <div class="order__wrapper">
-                    <form class="order__form" action="#" method="POST">
+                    <form class="order__form">
                         <h1 class="order__title">Оформление заказа</h1>
                         <div class="order__input-wrapper">
                             <label class="order__input-label" for="name">Имя</label>
@@ -41,21 +41,22 @@
                         </div>
                         <div class="order__input-wrapper">
                             <label class="order__input-label" for="phone">Телефон</label>
-                            <input class="order__input-field" id="phone" type="tel" name="phone" autocomplete="tel" pattern="[0-9+() -]{10,18}" title="От 10 до 18 символов: цифры, плюс, скобки, пробел или дефис" required>
+                            <input class="order__input-field" id="phone" type="tel" name="phone" autocomplete="tel" pattern="[0-9+\(\) \-]{10,18}" title="От 10 до 18 символов: цифры, плюс, скобки, пробел или дефис" required>
                         </div>
                         <div class="order__input-wrapper">
-                            <label class="order__input-label" for="email">Email почта</label>
+                            <label class="order__input-label" for="email">Email</label>
                             <input class="order__input-field" id="email" type="email" name="email" autocomplete="email">
                         </div>
-                        <fieldset class="order__input-wrapper">
-                            <legend for="delivery-method" class="order__input-label">Способ получения</legend>
-                            <select id="delivery-method" name="delivery_method" required>
-                                <option value="courier" selected>Курьером по городу</option>
+                        <div class="order__input-wrapper">
+                            <label class="order__input-label" for="delivery-method">Способ получения</label>
+                            <select class="order__input-field" id="delivery-method" name="delivery_method" required>
+                                <option value="" selected disabled>Выберите способ</option>
+                                <option value="courier">Курьером по городу</option>
                                 <option value="pickup">Самовывоз</option>
                                 <option value="kazpost">Казпочта</option>
                                 <option value="cdek">СДЭК / Транспортная компания</option>
                             </select>
-                        </fieldset>
+                        </div>
                         <div class="order__input-wrapper">
                             <label class="order__input-label" for="address">Адрес</label>
                             <input class="order__input-field" id="address" type="text" name="address" autocomplete="street-address">
@@ -69,7 +70,7 @@
                             <textarea class="order__input-field" name="comment" id="comment" maxlength="300"></textarea>
                         </div>
                         <label><input type="checkbox" name="agreement" required>Согласна на обработку данных</label>
-                        <button class="order__order-btn">Отправить заказ</button>
+                        <button class="order__order-btn" type="submit">Отправить заказ</button>
                     </form>
                     <div class="order__info-wrapper">
                         <h2 class="order__heading">Ваш заказ</h2>
@@ -95,9 +96,9 @@
                                 <span class="order__product-price">18 990 тг.</span>
                                 <div class="order__product-count-wrapper">
                                     <div class="order__product-count-inner">
-                                        <button class="order__product-count-btn" type="button">-</button>
+                                        <button class="order__product-count-btn" type="button" aria-label="Уменьшить количество">-</button>
                                         <span class="order__product-count">1</span>
-                                        <button class="order__product-count-btn" type="button">+</button>
+                                        <button class="order__product-count-btn" type="button" aria-label="Увеличить количество">+</button>
                                     </div>
                                     <button class="order__product-delete" type="button" aria-label="Удалить товар из корзины">Удалить</button>
                                 </div>

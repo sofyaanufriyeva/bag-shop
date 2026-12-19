@@ -1,0 +1,47 @@
+.material-info {
+    padding: 56px 0 0;
+}
+
+.material-info__title {
+    font-size: 40px;
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 500;
+    margin-bottom: 24px;
+}
+
+
+.material-info__table-title {
+    font-weight: 700;
+    text-align: left;
+}
+
+.material-info__table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.material-info__table thead {
+    border-bottom: 2px #2B2A33 solid;
+    font-weight: 700;
+}
+
+.material-info__table th, .material-info__table td {
+    text-align: left;
+    padding: 5px;
+}
+
+.material-info__table tr:first-child {
+    border-bottom: 1px solid #2B2A33;
+}
+
+.material-info__table tr:not(:first-child) {
+    border-bottom: 1px solid #55545d;
+}
+
+.material-info__table tr th:first-child, .material-info__table tr th:nth-child(2) {
+    width: 30%;
+}
+
+.material-info__table tr th:not(:first-child) {
+    width: 40%;
+}

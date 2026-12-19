@@ -1,0 +1,15 @@
+.breadcrumbs {
+    list-style-type: none;
+    display: flex;
+}
+
+.breadcrumbs li:not(:last-child)::after {
+  content: "/";
+  margin: 0 8px; 
+  color: #2B2A33;   
+}
+
+.breadcrumbs a {
+    text-decoration: underline;
+    color: #2B2A33;
+}

@@ -1,0 +1,14 @@
+.introduction {
+    padding: 16px 0 0;
+}
+
+.introduction__title {
+    font-size: 60px;
+    margin-bottom: 16px;
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 500;
+}
+
+.introduction__text {
+    font-size: 18px;
+}

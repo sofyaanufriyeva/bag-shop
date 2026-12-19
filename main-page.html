@@ -8,6 +8,9 @@
     <meta property="og:title" content="Главная страница магазина сумок ручной работы" />
     <meta property="og:description" content="Вяжем сумки из трикотажной пряжи и плетем из хрустальных бусин на заказ - главная страница" />
     <meta property="og:image" content="./images/card-beaded-bag.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./style.css">
 </head>
 <body>
@@ -22,14 +25,14 @@
                                 <a href="catalog.html" class="header__nav-link">Каталог</a>
                             </li>
                             <li class="header__nav-item">
-                                <a href="about-us.html" class="header__nav-link">О мастерской</a>
+                                <a href="about-us.html" class="header__nav-link">О&nbsp;мастерской</a>
                             </li>
                             <li class="header__nav-item">
                                 <a href="how-order.html" class="header__nav-link">Как заказать</a>
                             </li>
                         </ul>
                     </nav>
-                    <button class="header__basket-btn" type="button">Корзина</button>
+                    <button class="header__basket-btn" type="button">Корзина (2)</button>
                 </div>
             </div>
         </div>
@@ -47,8 +50,8 @@
                         </div>
                     </div>
                     <div class="hero__img-wrapper">
-                        <img class="hero__image" src="./images/beaded-bag.jpg" alt="Сумка из бусин" width="296" height="440">
-                        <img class="hero__image" src="./images/knitted-bag.jpg" alt="Сумка вязаная крючком" width="296" height="440">
+                        <img class="hero__image-left" src="./images/beaded-bag.jpg" alt="Сумка из бусин" width="296" height="440">
+                        <img class="hero__image-right" src="./images/knitted-bag.jpg" alt="Сумка вязаная крючком" width="296" height="440">
                     </div>
                 </div>
             </div>
@@ -84,21 +87,21 @@
                         <article class="new-arrivals__card">
                             <img class="new-arrivals__image" src="./images/new-beaded-bag-1.jpg" alt="Сумка Aperol оранжевого цвета, плетёная из бусин" width="340" height="340" loading="lazy">
                             <h3 class="new-arrivals__name">Aperol</h3>
-                            <p class="new-arrivals__price">29 990 тг.</p>
+                            <p class="new-arrivals__price">29&nbsp;990&nbsp;тг.</p>
                         </article>
                     </a>
                     <a href="product-forest.html" class="new-arrivals__link">
                         <article class="new-arrivals__card">
                             <img class="new-arrivals__image" src="./images/new-knitted-bag.jpg" alt="Сумка Forest светло-коричневого цвета, вязаная крючком" width="340" height="340" loading="lazy">
                             <h3 class="new-arrivals__name">Forest</h3>
-                            <p class="new-arrivals__price">18 990 тг.</p>
+                            <p class="new-arrivals__price">18&nbsp;990&nbsp;тг.</p>
                         </article>
                     </a>
                     <a href="product-pearl.html" class="new-arrivals__link">
                         <article class="new-arrivals__card">
                             <img class="new-arrivals__image" src="./images/new-beaded-bag-2.jpg" alt="Сумка Pearl белого цвета, плетёная из бусин" width="340" height="340" loading="lazy">
                             <h3 class="new-arrivals__name">Pearl</h3>
-                            <p class="new-arrivals__price">24 990 тг.</p>
+                            <p class="new-arrivals__price">24&nbsp;990&nbsp;тг.</p>
                         </article>
                     </a>
                 </div>
@@ -113,21 +116,21 @@
                     <ul class="footer__socials-list">
                         <li class="footer__socials-item">
                             <a href="#" class="footer__socials-link" aria-label="Перейти в Телеграм">
-                                <svg width="20" height="20" aria-hidden="true">
+                                <svg class="footer__socials-svg" width="20" height="20" aria-hidden="true">
                                     <use xlink:href="./icons/telegram.svg#telegram-icon"></use>
                                 </svg>
                             </a>
                         </li>
                         <li class="footer__socials-item">
                             <a href="#" class="footer__socials-link" aria-label="Перейти в Инстаграм">
-                                <svg width="20" height="20" aria-hidden="true">
+                                <svg class="footer__socials-svg" width="20" height="20" aria-hidden="true">
                                     <use xlink:href="./icons/instagram.svg#instagram-icon"></use>
                                 </svg>
                             </a>
                         </li>
                         <li class="footer__socials-item">
                             <a href="#" class="footer__socials-link" aria-label="Написать нам на Почту">
-                                <svg width="20" height="20" aria-hidden="true">
+                                <svg class="footer__socials-svg" width="20" height="20" aria-hidden="true">
                                     <use xlink:href="./icons/mail.svg#mail-icon"></use>
                                 </svg>
                             </a>
@@ -149,8 +152,8 @@
                 <div class="basket__product-info">
                     <img class="basket__product-image" src="./images/new-beaded-bag-1.jpg" alt="Сумка Aperol оранжевого цвета, плетёная из бусин" height="72" width="72" loading="lazy">
                     <div class="basket__product-inner">
-                        <a href="product-aperol.html" class="basket__product-name">Сумка "Aperol"</a>
-                        <span class="basket__product-price">29 990 тг.</span>
+                        <a href="product-aperol.html" class="basket__product-name">Aperol</a>
+                        <span class="basket__product-price">29&nbsp;990&nbsp;тг.</span>
                         <div class="basket__product-count-wrapper">
                             <div class="basket__product-count-inner">
                                 <button class="basket__product-count-btn" type="button" aria-label="Уменьшить количество">-</button>
@@ -164,8 +167,8 @@
                 <div class="basket__product-info">
                     <img class="basket__product-image" src="./images/new-knitted-bag.jpg" alt="Сумка Forest светло-коричневого цвета, вязаная крючком" height="72" width="72" loading="lazy">
                     <div class="basket__product-inner">
-                        <a href="product-forest.html" class="basket__product-name">Сумка "Forest"</a>
-                        <span class="basket__product-price">18 990 тг.</span>
+                        <a href="product-forest.html" class="basket__product-name">Forest</a>
+                        <span class="basket__product-price">18&nbsp;990&nbsp;тг.</span>
                         <div class="basket__product-count-wrapper">
                             <div class="basket__product-count-inner">
                                 <button class="basket__product-count-btn" type="button" aria-label="Уменьшить количество">-</button>
@@ -180,7 +183,7 @@
             <div class="basket__links-wrapper">
                 <div class="basket__total-wrapper">
                     <span class="basket__total">Итого</span>
-                    <span class="basket__total-price">48 980 тг.</span>
+                    <span class="basket__total-price">48&nbsp;980&nbsp;тг.</span>
                 </div>
                 <a class="basket__order" href="ordering.html">Оформить заказ</a>
                 <button class="basket__continue-btn" type="button">Продолжить покупки</button>

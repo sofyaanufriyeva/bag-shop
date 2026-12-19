@@ -1,0 +1,40 @@
+.about-us {
+    padding: 16px 0 56px;
+}
+
+.about-us__wrapper {
+    display: flex;
+    gap: 40px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.about-us__title {
+    font-size: 60px;
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 500;
+    margin-bottom: 16px;
+}
+
+.about-us__text {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.about-us__btn {
+    display: flex;
+    margin-top: 24px;
+    padding: 14px 28px;
+    background-color: #2B2A33;
+    color: #FBF8F3;
+    border-radius: 50px;
+    max-width: 200px;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-us__image {
+    border-radius: 200px 200px 24px 24px;
+    width: 628px;
+    height: 460px;
+}

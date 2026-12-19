@@ -1,0 +1,37 @@
+.new-arrivals {
+    padding: 56px 0;
+}
+
+.new-arrivals__title {
+    font-size: 44px;
+    font-family: "Cormorant Garamond", serif;
+    margin-bottom: 24px;
+}
+
+.new-arrivals__wrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.new-arrivals__link {
+    color: inherit;
+}
+
+.new-arrivals__image {
+    width: 411px;
+    height: 340px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+}
+
+.new-arrivals__name {
+    text-transform: uppercase;
+    font-size: 18px;
+    margin-bottom: 2px;
+}
+
+.new-arrivals__price {
+    text-transform: uppercase;
+    font-size: 16px;
+}

@@ -1,0 +1,40 @@
+.methods {
+    padding: 56px 0 0;
+}
+
+
+.methods__table-title {
+    font-weight: 700;
+    text-align: left;
+}
+
+.methods__table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.methods__table thead {
+    border-bottom: 2px #2B2A33 solid;
+    font-weight: 700;
+}
+
+.methods__table th, .methods__table td {
+    text-align: left;
+    padding: 5px;
+}
+
+.methods__table tr:first-child {
+    border-bottom: 1px solid #2B2A33;
+}
+
+.methods__table tr:not(:first-child) {
+    border-bottom: 1px solid #55545d;
+}
+
+.methods__table tr th:first-child, .methods__table tr th:nth-child(2) {
+    width: 40%;
+}
+
+.methods__table tr th:not(:first-child) {
+    width: 20%;
+}

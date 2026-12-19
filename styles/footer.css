@@ -1,0 +1,29 @@
+.footer {
+    padding: 24px 0;
+    background-color: #2B2A33;
+}
+
+.footer__wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer__logo-link {
+    color: #FBF8F3;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 30px;
+}
+
+.footer__socials-list {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer__socials-svg {
+    color: #FBF8F3;
+    width: 30px;
+    height: 30px;
+}

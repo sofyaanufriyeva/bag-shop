@@ -1,0 +1,77 @@
+.main-info {
+    padding: 16px 0 0;
+}
+
+.main-info__title {
+    font-size: 60px;
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 500;
+    margin: 12px 0;
+}
+
+.main-info__heading {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.main-info__text {
+    font-size: 16px;
+    margin-bottom: 28px;
+}
+
+.main-info__wrapper {
+    display: grid;
+    grid-template-columns: 1fr 405px;
+    gap: 32px;
+}
+
+.main-info__cards-wrapper {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+}
+
+.main-info__card-link {
+    color: inherit;
+}
+
+.main-info__image {
+    width: 405px;
+    height: 340px;
+    border-radius: 20px;
+}
+
+.main-info__card-title {
+    margin-bottom: 2px;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.main-info__add-info {
+    border: 1px #2B2A33 dashed;
+    border-radius: 20px;
+    padding: 26px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+}
+
+.main-info__add-title {
+    margin-bottom: 12px;
+    font-size: 28px;
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 500;
+}
+
+.main-info__add-text {
+    margin-bottom: 12px;
+}
+
+.main-info__add-link {
+    padding: 10px 22px;
+    background-color: #2B2A33;
+    color: #FBF8F3;
+    font-weight: 700;
+    border-radius: 50px;
+}

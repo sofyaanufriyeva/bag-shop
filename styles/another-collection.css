@@ -1,0 +1,42 @@
+.another-collection {
+    padding: 64px 0 56px;
+}
+
+.another-collection__title {
+    font-size: 40px;
+    margin-bottom: 20px;
+    font-weight: 500;
+    font-family: "Cormorant Garamond", serif;
+}
+
+.another-collection__wrapper {
+    padding: 21px;
+    display: flex;
+    gap: 32px;
+    border: 1px #2B2A33 solid;
+    border-radius: 24px;
+    align-items: center;
+}
+
+.another-collection__image {
+    width: 220px;
+    height: 150px;
+    border-radius: 16px;
+}
+
+.another-collection__heading {
+    margin-bottom: 6px;
+    font-size: 30px;
+    font-weight: 500;
+    font-family: "Cormorant Garamond", serif;
+}
+
+.another-collection__text {
+    margin-bottom: 10px;
+}
+
+.another-collection__link {
+    color: inherit;
+    font-weight: 700;
+    text-decoration: underline;
+}

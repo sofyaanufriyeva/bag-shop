@@ -1,0 +1,143 @@
+.order {
+    padding: 16px 0 56px;
+}
+
+.order__wrapper {
+    display: grid;
+    grid-template-columns: 1fr 518px;
+    gap: 56px;
+}
+
+.order__title {
+    font-size: 60px;
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.order__input-wrapper {
+    display: flex;
+    gap: 6px;
+    flex-direction: column;
+}
+
+.order__input-field {
+    padding: 12px 14px;
+    border-radius: 12px;
+    margin-bottom: 18px;
+    outline: none;
+    border: #8B8794 1px solid;
+}
+
+.order__input-field-textarea {
+    min-height: 100px;
+    padding: 12px 14px;
+    border-radius: 12px;
+    margin-bottom: 18px;
+    outline: none;
+    border: #8B8794 1px solid;
+}
+
+.order__checkbox {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.order__order-btn {
+    padding: 14px 28px;
+    background-color: #2B2A33;
+    color: #FBF8F3;
+    border-radius: 50px;
+    font-weight: 700;
+}
+
+.order__info-wrapper {
+    background-color: #F6EDEF;
+    height: unset;
+    padding: 24px;
+    border-radius: 24px;
+    align-self: start
+}
+
+.order__heading {
+    font-size: 32px;
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.order__product-info {
+    display: flex;
+    gap: 14px;
+    margin-bottom: 22px;
+}
+
+.order__product-image {
+    border-radius: 14px;
+    width: 72px;
+    height: 72px;
+}
+
+.order__product-inner {
+    display: flex;
+    flex-direction: column;
+}
+
+.order__product-name {
+    color: inherit;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.order__product-price {
+    text-transform: uppercase;
+    margin-bottom: 6px;
+}
+
+.order__product-count-wrapper {
+    display: flex;
+    gap: 20px;
+}
+
+.order__product-count-inner {
+    display: flex;
+    gap: 8px;
+}
+
+.order__product-count-btn {
+    border: 1px #2B2A33 solid;
+    padding: 2px 12px;
+    border-radius: 50px;
+    font-size: 15px;
+    background-color: transparent;
+}
+
+.order__product-count {
+    font-size: 16px;
+}
+
+.order__product-delete {
+    font-size: 14px;
+    background-color: transparent;
+    text-decoration: underline;
+    color: inherit;
+}
+
+.order__total-wrapper {
+    border-top: #2B2A33 1px solid;
+    padding: 12px 0 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.order__total {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.order__total-price {
+    font-size: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+}

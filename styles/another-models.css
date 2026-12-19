@@ -1,0 +1,31 @@
+.another-models {
+    padding: 56px 0;
+}
+
+.another-models__title {
+    font-size: 40px;
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 500;
+    margin-bottom: 24px;
+}
+
+.another-models__wrapper {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+}
+
+.another-models__link {
+    color: inherit;
+}
+
+.another-models__image {
+    height: 240px;
+    border-radius: 20px;
+}
+
+.another-models__heading {
+    font-weight: 700;
+    font-size: 18px;
+    margin-bottom: 2px;
+}

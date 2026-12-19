@@ -1,0 +1,75 @@
+.catalog {
+    padding: 16px 0 56px;
+}
+
+.catalog__title {
+    font-size: 60px;
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.catalog__filters-wrapper {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.catalog__filters-inner {
+    display: flex;
+    gap: 8px;
+}
+
+.catalog__filter-btn {
+    background-color: transparent;
+    border: #2B2A33 1px solid;
+    border-radius: 50px;
+    padding: 8px 18px;
+}
+
+.catalog__filter-btn.is-active {
+    background-color: #2B2A33;
+    color: #FBF8F3;
+}
+
+.catalog__sort-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.catalog__sort-select {
+    padding: 12px 14px;
+    border-radius: 12px;
+    color: inherit;
+}
+
+.catalog__wrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+}
+
+.catalog__link {
+    color: inherit;
+}
+
+.catalog__image {
+    width: 405px;
+    height: 340px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+}
+
+.catalog__name {
+    font-weight: 700;
+    font-size: 18px;
+    margin-bottom: 2px;
+    text-transform: uppercase;
+}
+
+.catalog__price {
+    text-transform: uppercase;
+}

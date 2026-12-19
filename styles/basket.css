@@ -1,0 +1,143 @@
+.basket {
+    margin: 0;
+    margin-left: auto; 
+    height: 100vh;
+    max-height: 100vh; 
+    width: 440px;
+    max-width: 100vw;
+    border: none;
+    box-sizing: border-box;
+    background-color: #FBF8F3;
+    padding: 32px;
+    position: relative;
+}
+
+.basket::backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.basket__close-btn {
+    width: 20px;
+    height: 20px;
+    background-color: transparent;
+    position: absolute;
+    top: 32px;
+    right: 32px;
+    stroke: #2B2A33;
+}
+
+.basket__wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.basket__info-wrapper {
+    margin-bottom: 22px;
+}
+
+.basket__title {
+    font-size: 34px;
+    font-family: "Cormorant Garamond", serif;
+    margin-bottom: 20px;
+}
+
+.basket__product-info {
+    display: flex;
+    gap: 14px;
+}
+
+.basket__product-image {
+    border-radius: 14px;
+    width: 72px;
+    height: 72px;
+}
+
+.basket__product-inner {
+    display: flex;
+    flex-direction: column;
+}
+
+.basket__product-name {
+    text-transform: uppercase;
+    font-weight: 700;
+    color: inherit;
+}
+
+.basket__product-price {
+    text-transform: uppercase;
+    margin-bottom: 6px;
+}
+
+.basket__product-count-wrapper {
+    display: flex;
+    gap: 20px;
+}
+
+.basket__product-count-inner {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.basket__product-count-btn {
+    border: 1px #2B2A33 solid;
+    padding: 2px 12px;
+    border-radius: 50px;
+    font-size: 15px;
+    background-color: transparent;
+}
+
+.basket__product-count {
+    font-size: 16px;
+}
+
+.basket__product-delete {
+    font-size: 14px;
+    background-color: transparent;
+    text-decoration: underline;
+    color: inherit;
+}
+
+.basket__links-wrapper {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.basket__total-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+}
+
+.basket__total {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.basket__total-price {
+    font-size: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.basket__order {
+    padding: 14px;
+    width: 100%;
+    background-color: #2B2A33;
+    color: #FBF8F3;
+    border-radius: 50px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 12px;
+}
+
+.basket__continue-btn {
+    text-decoration: underline;
+    background-color: transparent;
+}

@@ -1,0 +1,40 @@
+.header {
+    padding: 24px 0;
+}
+
+.header__wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__logo-link {
+    font-size: 30px;
+    color: inherit;
+    text-decoration: none;
+    font-family: "Cormorant Garamond", serif;
+}
+
+.header__inner {
+    display: flex;
+    gap: 32px;
+    align-items: center;
+}
+
+.header__nav-list {
+    list-style-type: none;
+    display: flex;
+    gap: 32px;
+}
+
+.header__nav-link {
+    color: inherit;
+    text-decoration: none;
+}
+
+.header__basket-btn {
+    background-color: #2B2A33;
+    color: #FBF8F3;
+    padding: 10px 22px;
+    border-radius: 20px;
+}

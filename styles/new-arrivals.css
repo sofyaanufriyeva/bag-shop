@@ -18,6 +18,22 @@
     color: inherit;
 }
 
+.new-arrivals__card {
+    position: relative;
+}
+
+.new-arrivals__badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background-color: #2B2A33;
+    color: #FBF8F3;
+    padding: 6px 12px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 14px;
+}
+
 .new-arrivals__image {
     width: 411px;
     height: 340px;

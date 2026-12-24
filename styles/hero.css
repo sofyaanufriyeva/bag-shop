@@ -10,6 +10,25 @@
     gap: 48px;
 }
 
+@media (max-width: 1280px)  {
+    .hero__wrapper {
+        grid-template-columns: 1fr 552px;
+    }
+}
+
+@media (max-width: 1000px) {
+    .hero__wrapper {
+        grid-template-columns: 1fr;
+        gap: 42px;
+    }
+}
+
+@media (max-width: 360px) {
+    .hero__wrapper {
+        gap: 32px;
+    }
+}
+
 .hero__title {
     font-family: "Cormorant Garamond", serif;
     font-size: 60px;
@@ -17,15 +36,46 @@
     margin-bottom: 16px;
 }
 
+@media (max-width: 1280px) {
+    .hero__title {
+        font-size: 56px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero__title {
+        font-size: 48px;
+    }
+}
+
+@media (max-width: 360px) {
+    .hero__title {
+        font-size: 36px;
+    }
+}
+
 .hero__text {
     font-size: 18px;
     margin-bottom: 24px;
+}
+
+@media (max-width: 768px) {
+    .hero__text {
+        max-width: 460px;
+    }
 }
 
 .hero__buttons-wrapper {
     display: flex;
     gap: 12px;
     align-items: center;
+}
+
+@media (max-width: 360px) {
+    .hero__buttons-wrapper {
+        flex-direction: column;
+        align-items: start;
+    }
 }
 
 .hero__catalog-btn {
@@ -55,9 +105,47 @@
     height: 440px;
 }
 
+@media (max-width: 1280px) {
+    .hero__image-left {
+        width: 268px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero__image-left {
+        min-width: 0;
+        height: 380px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero__image-left {
+        height: 260px;
+    }
+}
+
 .hero__image-right {
     border-radius: 0 0 200px 200px;
     width: 300px;
     height: 440px;
     margin-top: 40px;
+}
+
+@media (max-width: 1280px) {
+    .hero__image-right {
+        width: 268px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero__image-right {
+        min-width: 0;
+        height: 380px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero__image-right {
+        height: 260px;
+    }
 }

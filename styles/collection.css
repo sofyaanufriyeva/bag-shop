@@ -15,6 +15,12 @@
     gap: 24px;
 }
 
+@media (max-width: 480px) {
+    .collection__wrapper {
+        grid-template-columns: 1fr;
+    }
+}
+
 .collection__card {
     border-radius: 24px;
     overflow: hidden;

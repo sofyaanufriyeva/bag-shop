@@ -14,6 +14,12 @@
     gap: 24px;
 }
 
+@media (max-width: 750px) {
+    .new-arrivals__wrapper {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
 .new-arrivals__link {
     color: inherit;
 }
@@ -34,11 +40,35 @@
     font-size: 14px;
 }
 
+@media (max-width: 768px) {
+    .new-arrivals__badge {
+        font-size: 10px;
+    }
+}
+
 .new-arrivals__image {
     width: 411px;
     height: 340px;
     border-radius: 20px;
     margin-bottom: 12px;
+}
+
+@media (max-width: 1280px) {
+    .new-arrivals__image {
+        height: 320px;
+    }
+}
+
+@media (max-width: 1000px) {
+    .new-arrivals__image {
+        height: 260px;
+    }
+}
+
+@media (max-width: 560px) {
+    .new-arrivals__image {
+        height: 150px;
+    }
 }
 
 .new-arrivals__name {

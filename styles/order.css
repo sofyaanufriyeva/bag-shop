@@ -8,11 +8,42 @@
     gap: 56px;
 }
 
+@media (max-width: 1280px) {
+    .order__wrapper {
+        grid-template-columns: 1fr 467px;
+    }
+}
+
+@media (max-width: 1000px) {
+    .order__wrapper {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+}
+
 .order__title {
     font-size: 60px;
     font-family: "Cormorant Garamond", serif;
     font-weight: 500;
     margin-bottom: 20px;
+}
+
+@media (max-width: 1280px) {
+    .order__title {
+        font-size: 56px;
+    }
+}
+
+@media (max-width: 768px) {
+    .order__title {
+        font-size: 48px;
+    }
+}
+
+@media (max-width: 360px) {
+    .order__title {
+        font-size: 36px;
+    }
 }
 
 .order__input-wrapper {

@@ -9,10 +9,34 @@
     margin-bottom: 24px;
 }
 
+@media (max-width: 1280px) {
+    .another-models__title {
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 768px) {
+    .another-models__title {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 360px) {
+    .another-models__title {
+        font-size: 28px;
+    }
+}
+
 .another-models__wrapper {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 32px;
+}
+
+@media (max-width: 768px) {
+    .another-models__wrapper {
+        gap: 16px;
+    }
 }
 
 .another-models__link {
@@ -22,6 +46,12 @@
 .another-models__image {
     height: 240px;
     border-radius: 20px;
+}
+
+@media (max-width: 768px) {
+    .another-models__image {
+        height: 200px;
+    }
 }
 
 .another-models__heading {

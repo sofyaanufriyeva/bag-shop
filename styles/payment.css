@@ -8,3 +8,21 @@
     font-family: "Cormorant Garamond", serif;
     font-weight: 500;
 }
+
+@media (max-width: 1280px) {
+    .payment__title {
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 768px) {
+    .payment__title {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 360px) {
+    .payment__title {
+        font-size: 28px;
+    }
+}

@@ -9,6 +9,24 @@
     font-weight: 500;
 }
 
+@media (max-width: 1280px) {
+    .introduction__title {
+        font-size: 56px;
+    }
+}
+
+@media (max-width: 768px) {
+    .introduction__title {
+        font-size: 48px;
+    }
+}
+
+@media (max-width: 360px) {
+    .introduction__title {
+        font-size: 36px;
+    }
+}
+
 .introduction__text {
     font-size: 18px;
 }

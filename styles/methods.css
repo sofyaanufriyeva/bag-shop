@@ -2,8 +2,32 @@
     padding: 56px 0 0;
 }
 
-
 .methods__table-title {
+    font-size: 40px;
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 500;
+    margin-bottom: 24px;
+}
+
+@media (max-width: 1280px) {
+    .methods__table-title {
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 768px) {
+    .methods__table-title {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 360px) {
+    .methods__table-title {
+        font-size: 28px;
+    }
+}
+
+.methods__table-heading {
     font-weight: 700;
     text-align: left;
 }

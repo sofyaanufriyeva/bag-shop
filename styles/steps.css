@@ -9,10 +9,35 @@
     font-weight: 500;
 }
 
+@media (max-width: 1280px) {
+    .steps__title {
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 768px) {
+    .steps__title {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 360px) {
+    .steps__title {
+        font-size: 28px;
+    }
+}
+
 .steps__wrapper {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 20px;
+}
+
+@media (max-width: 620px) {
+    .steps__wrapper {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
 }
 
 .steps__card {

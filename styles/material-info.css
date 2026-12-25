@@ -9,6 +9,11 @@
     margin-bottom: 24px;
 }
 
+@media (max-width: 360px) {
+    .material-info__title {
+        font-size: 32px;
+    }
+}
 
 .material-info__table-title {
     font-weight: 700;

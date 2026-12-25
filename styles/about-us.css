@@ -9,11 +9,35 @@
     align-items: center;
 }
 
+@media (max-width: 1000px) {
+    .about-us__wrapper {
+        flex-direction: column;
+    }
+} 
+
 .about-us__title {
     font-size: 60px;
     font-family: "Cormorant Garamond", serif;
     font-weight: 500;
     margin-bottom: 16px;
+}
+
+@media (max-width: 1280px) {
+    .about-us__title {
+        font-size: 56px;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-us__title {
+        font-size: 48px;
+    }
+}
+
+@media (max-width: 360px) {
+    .about-us__title {
+        font-size: 36px;
+    }
 }
 
 .about-us__text {
@@ -37,4 +61,23 @@
     border-radius: 200px 200px 24px 24px;
     width: 628px;
     height: 460px;
+}
+
+@media (max-width: 1280px)  {
+    .about-us__image {
+        width: 564px;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-us__image {
+        width: 100%;
+        height: 320px;
+    }
+}
+
+@media (max-width: 360px) {
+    .about-us__image {
+        height: 240px;
+    }
 }

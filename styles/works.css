@@ -5,10 +5,22 @@
     margin-bottom: 24px;
 }
 
+@media (max-width: 360px) {
+    .works__title {
+        font-size: 32px;
+    }
+}
+
 .works__wrapper {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 24px;
+}
+
+@media (max-width: 530px) {
+    .works__wrapper {
+        grid-template-columns: 1fr;
+    }
 }
 
 .works__card {

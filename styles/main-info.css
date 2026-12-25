@@ -9,6 +9,24 @@
     margin: 12px 0;
 }
 
+@media (max-width: 1280px) {
+    .main-info__title {
+        font-size: 56px;
+    }
+}
+
+@media (max-width: 768px) {
+    .main-info__title {
+        font-size: 48px;
+    }
+}
+
+@media (max-width: 360px) {
+    .main-info__title {
+        font-size: 36px;
+    }
+}
+
 .main-info__heading {
     font-size: 18px;
     margin-bottom: 8px;
@@ -21,14 +39,20 @@
 
 .main-info__wrapper {
     display: grid;
-    grid-template-columns: 1fr 405px;
+    grid-template-columns: repeat(3, 1fr);
     gap: 32px;
 }
 
-.main-info__cards-wrapper {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 32px;
+@media (max-width: 850px) {
+    .main-info__wrapper {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 560px) {
+    .main-info__wrapper {
+        grid-template-columns: 1fr;
+    }
 }
 
 .main-info__card-link {
@@ -39,6 +63,26 @@
     width: 405px;
     height: 340px;
     border-radius: 20px;
+}
+
+
+@media (max-width: 1280px) {
+    .main-info__image {
+        height: 320px;
+    }
+}
+
+@media (max-width: 850px) {
+    .main-info__image {
+        width: 100%;
+        height: 300px;
+    }
+}
+
+@media (max-width: 360px) {
+    .main-info__image {
+        height: 240px;
+    }
 }
 
 .main-info__card-title {

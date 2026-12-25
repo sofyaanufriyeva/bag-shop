@@ -21,7 +21,7 @@
     }
 }
 
-@media (max-width: 360px) {
+@media (max-width: 480px) {
     .another-collection__title {
         font-size: 28px;
     }

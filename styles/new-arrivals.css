@@ -8,6 +8,12 @@
     margin-bottom: 24px;
 }
 
+@media (max-width: 480px) {
+    .new-arrivals__title {
+        font-size: 32px;
+    }
+}
+
 .new-arrivals__wrapper {
     display: grid;
     grid-template-columns: repeat(3, 1fr);

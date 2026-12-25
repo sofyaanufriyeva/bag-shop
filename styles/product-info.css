@@ -93,7 +93,7 @@
     }
 }
 
-@media (max-width: 450px) {
+@media (max-width: 480px) {
     .product-info__title {
         font-size: 36px;
     }

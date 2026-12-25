@@ -28,7 +28,7 @@
     }
 }
 
-@media (max-width: 360px) {
+@media (max-width: 480px) {
     .questions__title {
         font-size: 28px;
     }

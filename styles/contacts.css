@@ -16,19 +16,19 @@
     color: #FBF8F3;
 }
 
-@media (max-width: 360px) {
+@media (max-width: 1280px) {
     .contacts__title {
         font-size: 36px;
     }
 }
 
-@media (max-width: 360px) {
+@media (max-width: 768px) {
     .contacts__title {
         font-size: 32px;
     }
 }
 
-@media (max-width: 360px) {
+@media (max-width: 480px) {
     .contacts__title {
         font-size: 28px;
     }

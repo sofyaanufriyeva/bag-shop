@@ -21,7 +21,7 @@
     }
 }
 
-@media (max-width: 360px) {
+@media (max-width: 480px) {
     .methods__table-title {
         font-size: 28px;
     }

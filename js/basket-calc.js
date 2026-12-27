@@ -22,4 +22,4 @@ const totalAll = totalAperol + totalForest + totalPearl
 console.log(bagNameAperol + ': ' + countAperol + ' шт., ' + totalAperol)
 console.log(bagNameForest + ': ' + countForest + ' шт., ' + totalForest)
 console.log(bagNamePearl + ': ' + countPearl + ' шт., ' + totalPearl)
-console.log(totalAll)
+console.log('Итого: ' + totalAll + ' тг.')

@@ -1,9 +1,9 @@
-const bagNameAperol = "Aperol" // Выбрала конст потому что названия сумок меняться не будут
+const bagNameAperol = "Aperol" // Выбрала const потому что названия сумок меняться не будут
 const priceAperol = 29990 // Та же самая причина, цена не будет меняться
 let countAperol = 1 // А от количество меняться может, поэтому let
 
 const bagNameForest = "Forest"
-const priceForest = 29990
+const priceForest = 18990
 let countForest = 1
 
 const bagNamePearl = "Pearl"

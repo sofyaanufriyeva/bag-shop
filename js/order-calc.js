@@ -18,3 +18,34 @@ const canOrder = quantityNumber > 0 && totalPrice <= 100000
 
 console.log('Количество равно 2: ' + (quantityNumber === 2))
 console.log('Общая сумма: ' + totalPrice + ', бесплатная ли доставка: ' + isFreeDelivery + ', можно ли заказать: ' + canOrder)
+
+const method = "bike"
+
+switch (method) {
+    case "courier":
+        console.log("Курьер, 1 день");
+        break;
+    case "pickup":
+        console.log("Самовывоз, бесплатно");
+        break;
+    case "kazpost":
+    case "cdek":
+        console.log("Доставка по стране");
+        break;
+    default:
+        console.log("Выберите способ получения");
+}
+
+const promo = "abc"
+
+switch (promo) {
+    case "SALE10":
+        console.log("Скидка 10%");
+        break;
+    case "SALE20":
+    case "VIP":
+        console.log("Скидка 20%");
+        break;
+    default:
+        console.log("Промокод не найден")
+}
